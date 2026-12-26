@@ -1,0 +1,14 @@
+{
+  "name": "movahedifar-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official redesigned website of Dr. Mohammad Sadegh Movahedifar.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check script.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
